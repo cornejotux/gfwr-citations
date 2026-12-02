@@ -1,5 +1,18 @@
 [
   {
+    "authors": "Shreya Yadav; Marah J. Hardt; Lauren Apollaro; Frances Mapes-Pearson; Alison Grantham; Blake Harris; S. Hoyt Peckham; Abdulla Shakir Mohamed; M. Shiham Adam; Anes Jerina; S. Velvizhi; Yudi Herdiana; Victor P.H. Nikijuluw; Candida Putri; Yolanda MTN Apituley; Dionisius Bawole; Juno Fitzpatrick Castillo; Elena M. Finkbeiner",
+    "cites_dois": [
+      "10.1016/j.marpol.2015.11.010"
+    ],
+    "doi": "10.1088/2976-601x/aea4b8",
+    "id": "W7212081904",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W7212081904",
+    "title": "Who benefits from sustainable seafood? Examining equity across voluntary sustainability standards in small-scale fisheries",
+    "url": "https://doi.org/10.1088/2976-601x/aea4b8",
+    "year": 2026
+  },
+  {
     "authors": "Manuel E. Martínez‐González; Renato Gozzer-Wuest; Enrique Alonso Población; Juan Alfaro‐Fuentes; José T. Montero; Rodrigo Wiff",
     "cites_dois": [
       "10.1016/j.marpol.2015.11.010",
@@ -37,6 +50,19 @@
     "source_url": "https://openalex.org/W7161876816",
     "title": "The PACE Data Hackweek Launches a New Wave of Open Science: How We Did It (Twice), and Why",
     "url": "https://doi.org/10.5670/oceanog.2026.e204",
+    "year": 2026
+  },
+  {
+    "authors": "Jens Moen; Per Christian Krohnstad",
+    "cites_dois": [
+      "10.1002/eap.2022"
+    ],
+    "doi": "",
+    "id": "W7236977004",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W7236977004",
+    "title": "The Cost of Conservation: A Quantified Assessment of the Oslofjord Marine Protected Area",
+    "url": "https://openalex.org/W7236977004",
     "year": 2026
   },
   {
@@ -105,7 +131,33 @@
     "year": 2026
   },
   {
-    "authors": "Inês Tojeira; Sofia Pinto Ramalho; L. P. Ribeiro; Teresa Rafael; Mónica Albuquerque; Íris Sampaio; Blanca Rincón-Tomás; Luı́s Somoza; José Lino Costa; Henrique N. Cabral",
+    "authors": "Mayuresh Gangal; Rohan Arthur; Venkatachalam Suri; Awadhesh Pandit; Abhinav Tyagi; Praveen Prakash; Mihir Sule; Iravatee Majgaonkar; Jagdish Krishnaswamy; Uma Ramakrishnan",
+    "cites_dois": [
+      "10.1016/j.marpol.2017.01.024"
+    ],
+    "doi": "10.1111/cobi.70425",
+    "id": "W4400748144",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W4400748144",
+    "title": "Integrating fish biology, population genomics, and fishery policies for informed management of interjurisdictional multispecies fisheries",
+    "url": "https://doi.org/10.1111/cobi.70425",
+    "year": 2026
+  },
+  {
+    "authors": "Claudia Kelsall; Martin F. Quaas; Nicolas Quérou",
+    "cites_dois": [
+      "10.1016/j.marpol.2017.01.024"
+    ],
+    "doi": "10.1002/ajae.70098",
+    "id": "W4414495322",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W4414495322",
+    "title": "Income sharing for common pool resources with uncertain productivity",
+    "url": "https://doi.org/10.1002/ajae.70098",
+    "year": 2026
+  },
+  {
+    "authors": "Inês Tojeira; Sofia Pinto Ramalho; L. P. Ribeiro; Teresa Rafael; Mónica Albuquerque; Íris Sampaio; Blanca Rincón-Tomás; Luís Somoza; José Lino Costa; Henrique N. Cabral",
     "cites_dois": [
       "10.1111/j.1439-0485.2010.00372.x"
     ],
@@ -128,6 +180,19 @@
     "source_url": "https://openalex.org/W7143826592",
     "title": "Drivers of chefs’ purchasing behaviour towards eco-labelled seafood in the hospitality sector",
     "url": "https://doi.org/10.1108/bfj-05-2025-0675",
+    "year": 2026
+  },
+  {
+    "authors": "Hiroki Wakamatsu; Yutaro Sakai; Shuto Toyofuku; Nobuyuki Yagi",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.3390/su182312002",
+    "id": "W7239899292",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W7239899292",
+    "title": "Do MSC Assessment Scores Reflect Fish Stock Sustainability? Evidence from Certified and Uncertified Fisheries",
+    "url": "https://doi.org/10.3390/su182312002",
     "year": 2026
   },
   {
@@ -261,7 +326,7 @@
     "year": 2025
   },
   {
-    "authors": "Kieran J. Murphy; Denisse Fierro‐Arcos; Tyler Weaver Rohr; David B. Green; Camilla Novaglio; Katherine B. Baker; Kelly Ortega‐Cisneros; Tyler D. Eddy; Cheryl Shannon Harrison; Simeon L. Hill; Patrick Eskuche‐Keith; Camila Cataldo‐Mendez; Colleen M. Petrik; Matthew H. Pinkerton; Paul Spence; Ilaria Stollberg; Roshni C. Subramaniam; Rowan Trebilco; Vivitskaia Tulloch; Juliano Palacios‐Abrantes; Sophie Bestley; Daniele Bianchi; Philip W. Boyd; Pearse Buchanan; Andrea Bryndum‐Buchholz; Marta Coll M; Stuart Paul Corney; Samik Datta; Jason D. Everett; Romain Forestier; Elizabeth A. Fulton; Benjamin Keith Galton-Fenzi; Vianney Guibourd de Luzinais; Ryan Heneghan; Julia G. Mason; Maury Olivier; Clive R. McMahon; Eugene J. Murphy; Anthony James Richardson; Derek P. Tittensor; Scott Spillias; Jeroen Gerhard Steenbeek; Devi Veytia; Julia L. Blanchard",
+    "authors": "Kieran J. Murphy; Denisse Fierro‐Arcos; Tyler Weaver Rohr; David B. Green; Camilla Novaglio; Katherine B. Baker; Kelly Ortega‐Cisneros; Tyler D. Eddy; Cheryl Shannon Harrison; Simeon L. Hill; Patrick Eskuche‐Keith; Camila Cataldo‐Mendez; Colleen M. Petrik; Matthew H. Pinkerton; Paul Spence; Ilaria Stollberg; Roshni C. Subramaniam; Rowan Trebilco; Vivitskaia Tulloch; Juliano Palacios‐Abrantes; Sophie Bestley; Daniele Bianchi; Philip W. Boyd; Pearse Buchanan; Andrea Bryndum‐Buchholz; Marta Coll; Stuart Paul Corney; Samik Datta; Jason D. Everett; Romain Forestier; Elizabeth A. Fulton; Benjamin Keith Galton-Fenzi; Vianney Guibourd de Luzinais; Ryan Heneghan; Julia G. Mason; Maury Olivier; Clive R. McMahon; Eugene J. Murphy; Anthony James Richardson; Derek P. Tittensor; Scott Spillias; Jeroen Gerhard Steenbeek; Devi Veytia; Julia L. Blanchard",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
     ],
@@ -349,6 +414,19 @@
     "source_url": "https://openalex.org/W4411328676",
     "title": "Biogeographical Regions and Climate Change: Lanternfishes Shed Light on the Role of Climatic Barriers in the Southern Ocean",
     "url": "https://doi.org/10.1111/gcb.70256",
+    "year": 2025
+  },
+  {
+    "authors": "Yoko Tamura",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.20944/preprints202508.1736.v2",
+    "id": "W4413535432",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W4413535432",
+    "title": "Adapting Science-Based Fisheries Improvement Mechanisms in Japan ~ Insights from MSC Certification Assessments ~",
+    "url": "https://doi.org/10.20944/preprints202508.1736.v2",
     "year": 2025
   },
   {
@@ -469,16 +547,16 @@
     "year": 2024
   },
   {
-    "authors": "Mayuresh Gangal; Rohan Arthur; Venkatachalam Suri; Awadhesh Pandit; Abhinav Tyagi; Praveen Prakash; Mihir Sule; Iravatee Majgaonkar; Jagdish Krishnaswamy; Uma Ramakrishnan",
+    "authors": "Mohammad Rais; Musbir Musbir; Andi Assir Marimba; Budimawan Budimawan",
     "cites_dois": [
       "10.1016/j.marpol.2017.01.024"
     ],
-    "doi": "10.1101/2024.07.12.603026",
-    "id": "W4400748144",
+    "doi": "10.1088/1755-1315/1410/1/012002",
+    "id": "W4404618867",
     "source": "OpenAlex",
-    "source_url": "https://openalex.org/W4400748144",
-    "title": "Integrating fish biology, population genomics and fishery policies for informed management of interjurisdictional multi-species fisheries",
-    "url": "https://doi.org/10.1101/2024.07.12.603026",
+    "source_url": "https://openalex.org/W4404618867",
+    "title": "Length frequency distribution of yellow-tail fusilier (Caesio Cuning) in several fishing gears in the managed access and reserves of Pasikolaga, Buton Strait Muna Regency",
+    "url": "https://doi.org/10.1088/1755-1315/1410/1/012002",
     "year": 2024
   },
   {
@@ -521,7 +599,7 @@
     "year": 2024
   },
   {
-    "authors": "Benjamin C. Grime; Rilee Sanders; Tom Ford; Heather Burdick; Jeremy T. Claisse",
+    "authors": "Benjamin C. Grime; Rilee Sanders; Tom K. Ford; Heather Burdick; Jeremy T. Claisse",
     "cites_dois": [
       "10.1016/j.biocon.2017.03.014"
     ],
@@ -570,6 +648,19 @@
     "source_url": "https://openalex.org/W4378233603",
     "title": "The Ocean Transition: What to Learn from System Transitions",
     "url": "https://doi.org/10.1007/978-3-031-16277-0_12",
+    "year": 2023
+  },
+  {
+    "authors": "Lehua Gao; Xin Pang; Wanyu Gong; Xin Cheng",
+    "cites_dois": [
+      "10.1016/j.marpol.2015.11.010"
+    ],
+    "doi": "10.2139/ssrn.4608710",
+    "id": "W4387832230",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W4387832230",
+    "title": "The Driving Factors and Practice Models of Ecological Transformation in Marine Fisheries--A Case Study from China",
+    "url": "https://doi.org/10.2139/ssrn.4608710",
     "year": 2023
   },
   {
@@ -692,7 +783,7 @@
     "year": 2023
   },
   {
-    "authors": "Andy Steven; Kwasi Appeaning Addo; Ghislaine Llewellyn; Vu Thanh Ca; Isaac Boateng; Rodrigo Bustamante; Christopher Doropoulos; Chris Gillies; Mark Hemer; Priscila Lopes; James Kairo; Munsur Rahman; Lalao Aigrette Ravaoarinorotsihoarana; Megan I. Saunders; U. Rashid Sumaila; Frida Sidik; Louise Teh; Mat Vanderklift; Maria Vozzo",
+    "authors": "Andy Steven; Kwasi Appeaning Addo; Ghislaine Llewellyn; Vu Thanh Ca; Isaac Boateng; Rodrigo H. Bustamante; Christopher Doropoulos; Chris Gillies; Mark Hemer; Priscila Lopes; James Kairo; Munsur Rahman; Lalao Aigrette Ravaoarinorotsihoarana; Megan I. Saunders; U. Rashid Sumaila; Frida Sidik; Louise Teh; Mat Vanderklift; Maria L. Vozzo",
     "cites_dois": [
       "10.1002/eap.2022"
     ],
@@ -796,19 +887,6 @@
     "year": 2022
   },
   {
-    "authors": "Lee Matthews; Madeleine Pullman",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1007/978-3-319-98536-7_120",
-    "id": "W4285292737",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W4285292737",
-    "title": "Sustainable Supply Chain Management and Life Below Water",
-    "url": "https://doi.org/10.1007/978-3-319-98536-7_120",
-    "year": 2022
-  },
-  {
     "authors": "Nao Takashina; Toshinori Tanaka",
     "cites_dois": [
       "10.1002/eap.2022"
@@ -835,6 +913,19 @@
     "year": 2022
   },
   {
+    "authors": "Jin-Hwan Choi; Seongho Yun; Mi‐Jin Hong; Ki-Ho Kang; Who-Seung Lee",
+    "cites_dois": [
+      "10.1371/journal.pone.0186309"
+    ],
+    "doi": "10.11626/kjeb.2022.40.1.025",
+    "id": "W4224947686",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W4224947686",
+    "title": "Research trends in seabird and marine fish migration: Focusing on tracking methods and previous studies",
+    "url": "https://doi.org/10.11626/kjeb.2022.40.1.025",
+    "year": 2022
+  },
+  {
     "authors": "Savannah Ryburn; Wilker M. Ballantine; Florencia M. Loncan; Olivia G. Manning; Meggan A. Alston; Blaire Steinwand; John F. Bruno",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -848,7 +939,7 @@
     "year": 2022
   },
   {
-    "authors": "G. Testa; S. Neira; Ricardo Giesecke; Andrea Piñones",
+    "authors": "G. Testa; Sergio Peña Neira; Ricardo Giesecke; Andrea Piñones",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
     ],
@@ -926,6 +1017,19 @@
     "year": 2022
   },
   {
+    "authors": "Dwayne Appleby; Atsushi Watabe; Ngoc-Bao Pham; Caixia Mao; Peter King; Le Xuan Thinh; Dinh Manh Thang",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W7145146959",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W7145146959",
+    "title": "Guideline for Sustainable Consumption and Production in the Seafood Sector in Vietnam",
+    "url": "https://openalex.org/W7145146959",
+    "year": 2022
+  },
+  {
     "authors": "Valérie Le Brenne",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -960,7 +1064,7 @@
     "id": "W4214527570",
     "source": "OpenAlex",
     "source_url": "https://openalex.org/W4214527570",
-    "title": "Fishing opportunities for the deepwater cardinalfish ( Epigonus crassicaudus ) in the continental shelf break along central Chile",
+    "title": "Fishing opportunities for the deepwater cardinalfish (Epigonus crassicaudus) in the continental shelf break along central Chile",
     "url": "https://doi.org/10.1111/jai.14309",
     "year": 2022
   },
@@ -1044,7 +1148,7 @@
     "year": 2022
   },
   {
-    "authors": "Rita Nolasco; Jesús Dubert; José Luis Acuña; Alba Aguión; Teresa Cruz; JN Fernandes; Katja Geiger; David Jacinto; Gonzalo Macho; David Mateus; Antonella Rivera; Salvador Román; Éric Thiébaut; Elsa Vázquez; Henrique Queiroga",
+    "authors": "Rita Nolasco; Jesús Dubert; José Luis Acuña; Alba Aguión; Teresa Cruz; Joana N. Fernandes; Katja Geiger; David Jacinto; Gonzalo Macho; David Mateus; Antonella Rivera; Salvador Román; Éric Thiébaut; Elsa Vázquez; Henrique Queiroga",
     "cites_dois": [
       "10.1016/j.marpol.2017.01.024"
     ],
@@ -1054,6 +1158,19 @@
     "source_url": "https://openalex.org/W4285224900",
     "title": "Biophysical modelling of larval dispersal and population connectivity of a stalked barnacle: implications for fishery governance",
     "url": "https://doi.org/10.3354/meps14097",
+    "year": 2022
+  },
+  {
+    "authors": "U. Rashid Sumaila; Melissa Walsh; Kelly Hoareau; Anthony Cox; Louise Teh; Patrízia Raggi Abdallah; Wisdom Akpalu; Zuzy Anna; Dominique Benzaken; Beatrice Crona; Timothy P. Fitzgerald; Louise Heaps; Ibrahim Issifu; Katia Karousakis; Glenn‐Marie Lange; Amanda V. Leland; Dana D. Miller; Karen Sack; Durreen Shahnaz; Torsten Thiele; Niels K. Vestergaard; Nobuyuki Yagi; Junjie Zhang",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.1038/s41467-022-29418-x",
+    "id": "W4220770191",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W4220770191",
+    "title": "Author Correction: Financing a sustainable ocean economy",
+    "url": "https://doi.org/10.1038/s41467-022-29418-x",
     "year": 2022
   },
   {
@@ -1096,19 +1213,6 @@
     "year": 2021
   },
   {
-    "authors": "Lee Matthews; Madeleine Pullman",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1007/978-3-319-71064-8_120-1",
-    "id": "W4241814708",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W4241814708",
-    "title": "Sustainable Supply Chain Management and Life Below Water",
-    "url": "https://doi.org/10.1007/978-3-319-71064-8_120-1",
-    "year": 2021
-  },
-  {
     "authors": "Pedro Cardoso; Kofi Amponsah‐Mensah; João P. Barreiros; Jamie Bouhuys; Hubert Cheung; Alisa Davies; Sabrina Kumschick; Stuart J. Longhorn; Carlos A Martínez-Muñoz; Thaís Q. Morcatty; Gretchen Peters; William J. Ripple; Emmanuel Rivera-Téllez; Oliver Stringham; Adam Toomes; Patricia Tricorache; Caroline Sayuri Fukushima",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -1148,6 +1252,19 @@
     "year": 2021
   },
   {
+    "authors": "Jean-Paul Alaric; Wilson Célestin; Nicolas Diaz; Pierre Failler; Sylvain Gilles; Pierre‐Yves Hardy; Pierre-Guy Lafontant; Max François Millien; Pierre Morand; Sylvain Pioch; Jean‐Pascal Quod; Lionel Reynal; Catherine Sabinot; Grégoire Touron-Gardic; Brice Trouillet; Henri Vallès; Philippe Vendeville",
+    "cites_dois": [
+      "10.1016/j.marpol.2017.01.024"
+    ],
+    "doi": "10.4000/books.irdeditions.46855",
+    "id": "W4389106346",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W4389106346",
+    "title": "R4. L’effort de pêche",
+    "url": "https://doi.org/10.4000/books.irdeditions.46855",
+    "year": 2021
+  },
+  {
     "authors": "Juan Francisco Lechuga Sánchez; Amber Himes‐Cornell; Kathryn H. Dalton; Rebecca Metzner",
     "cites_dois": [
       "10.1002/eap.2022"
@@ -1161,7 +1278,33 @@
     "year": 2021
   },
   {
-    "authors": "Dale Squires; Lisa Taylor Ballance; Laurent Dagorn; Peter H. Dutton; Rebecca Lent",
+    "authors": "Elin Röös; Jörgen Larsson; Kajsa Resare Sahlin; Malin Jonell; Therese Lindahl; Erik André; Sarah Säll; Niklas Harring; U. Martin Persson",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W3169754533",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W3169754533",
+    "title": "Policy Options for Sustainable Food Consumption – Review and Recommendations for Sweden. Mistra Sustainable Consumption report 1:10",
+    "url": "https://openalex.org/W3169754533",
+    "year": 2021
+  },
+  {
+    "authors": "Laurenne Schiller",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W3189691641",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W3189691641",
+    "title": "On the influence of private stakeholders in the governance of international tuna fisheries",
+    "url": "https://openalex.org/W3189691641",
+    "year": 2021
+  },
+  {
+    "authors": "Dale E. Squires; Lisa Taylor Ballance; Laurent Dagorn; Peter H. Dutton; Rebecca Lent",
     "cites_dois": [
       "10.1002/eap.2022"
     ],
@@ -1239,7 +1382,7 @@
     "year": 2021
   },
   {
-    "authors": "U. Rashid Sumaila; Melissa Walsh; Kelly Hoareau; Anthony Cox; Louise S. L. Teh; Patrízia Raggi Abdallah; Wisdom Akpalu; Zuzy Anna; Dominique Benzaken; Beatrice Crona; Timothy P. Fitzgerald; Louise Heaps; Ibrahim Issifu; Katia Karousakis; Glenn‐Marie Lange; Amanda V. Leland; Dana D. Miller; Karen Sack; Durreen Shahnaz; Torsten Thiele; Niels K. Vestergaard; Nobuyuki Yagi; Junjie Zhang",
+    "authors": "U. Rashid Sumaila; Melissa Walsh; Kelly Hoareau; Anthony Cox; Louise Teh; Patrízia Raggi Abdallah; Wisdom Akpalu; Zuzy Anna; Dominique Benzaken; Beatrice Crona; Timothy P. Fitzgerald; Louise Heaps; Ibrahim Issifu; Katia Karousakis; Glenn‐Marie Lange; Amanda V. Leland; Dana D. Miller; Karen Sack; Durreen Shahnaz; Torsten Thiele; Niels K. Vestergaard; Nobuyuki Yagi; Junjie Zhang",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
@@ -1292,19 +1435,6 @@
     "year": 2021
   },
   {
-    "authors": "Massimo De Nardi; Sara Silvani; Carlo Facheris; Martina Pagnoncelli; Ambra Bisio; Emanuela Luisa Faelli; Antonio La Torre; Piero Ruggeri; Roberto Codella",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1016/j.jtherbio.2021.102901",
-    "id": "W3134150273",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W3134150273",
-    "title": "Effectiveness and safety of a thermal insulating coverage on the top of the cryo-cabin during a partial-body cryostimulation",
-    "url": "https://doi.org/10.1016/j.jtherbio.2021.102901",
-    "year": 2021
-  },
-  {
     "authors": "Anthony Winson; Jin Young Choi; Devan Hunter; Chantelle Ramsundar",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -1344,19 +1474,6 @@
     "year": 2021
   },
   {
-    "authors": "Amudha Thanarasu; Karthik Periyasamy; Subramanian Sivanesan",
-    "cites_dois": [
-      "10.1371/journal.pone.0186309"
-    ],
-    "doi": "10.1016/j.chemosphere.2021.131886",
-    "id": "W3195421814",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W3195421814",
-    "title": "An integrated anaerobic digestion and microbial electrolysis system for the enhancement of methane production from organic waste: Fundamentals, innovative design and scale-up deliberation",
-    "url": "https://doi.org/10.1016/j.chemosphere.2021.131886",
-    "year": 2021
-  },
-  {
     "authors": "Katrina D. Malakhoff; Robert James Miller",
     "cites_dois": [
       "10.1016/j.biocon.2017.03.014"
@@ -1385,8 +1502,7 @@
   {
     "authors": "Ashleigh Arton; Anthony Leiman; Gillian Petrokofsky; Hilde Toonen; Catherine Longo",
     "cites_dois": [
-      "10.1016/j.marpol.2015.11.010",
-      "10.1371/journal.pone.0043765"
+      "10.1016/j.marpol.2015.11.010"
     ],
     "doi": "10.1186/s13750-020-0188-9",
     "id": "W2905391664",
@@ -1410,6 +1526,19 @@
     "year": 2020
   },
   {
+    "authors": "Kendra L. Thomas Travaille",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.26182/5f2cf2b423aac",
+    "id": "W3049283157",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W3049283157",
+    "title": "The utility of fishery improvement projects (FIPs) for governing fishery transitions toward sustainability",
+    "url": "https://doi.org/10.26182/5f2cf2b423aac",
+    "year": 2020
+  },
+  {
     "authors": "Juliet M. Wong; Gretchen E. Hofmann",
     "cites_dois": [
       "10.1016/j.biocon.2017.03.014"
@@ -1420,6 +1549,19 @@
     "source_url": "https://openalex.org/W3004516445",
     "title": "The effects of temperature and pCO2 on the size, thermal tolerance and metabolic rate of the red sea urchin (Mesocentrotus franciscanus) during early development",
     "url": "https://doi.org/10.1007/s00227-019-3633-y",
+    "year": 2020
+  },
+  {
+    "authors": "Elin Röös; Jörgen Larsson; Kajsa Resare Sahlin; Malin Jonell; Therese Lindahl; Erik André; Sarah Säll; Niklas Harring; Martin Persson",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W3158573846",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W3158573846",
+    "title": "Styrmedel för hållbar matkonsumtion – en kunskapsöversikt och vägar framåt",
+    "url": "https://openalex.org/W3158573846",
     "year": 2020
   },
   {
@@ -1447,6 +1589,19 @@
     "source_url": "https://openalex.org/W3027800213",
     "title": "Shifting focus: The impacts of sustainable seafood certification",
     "url": "https://doi.org/10.1371/journal.pone.0233237",
+    "year": 2020
+  },
+  {
+    "authors": "Naresh C. Pradhan; Stephen M. Stohs; Junning Cai",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.3390/books978-3-03936-295-0",
+    "id": "W4205762737",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W4205762737",
+    "title": "Seafood Sustainability - Series I",
+    "url": "https://doi.org/10.3390/books978-3-03936-295-0",
     "year": 2020
   },
   {
@@ -1489,6 +1644,19 @@
     "year": 2020
   },
   {
+    "authors": "Achim Spiller; Britta Renner; Lieske Voget-Kleschin; Ulrike Arens-Azevêdo; Alfons Balmann; Hans Konrad Biesalski; Regina Birner; Wolfgang Bokelmann; Olaf Christen; Matthias Gauly; Harald Grethe; Uwe Latacz‐Lohmann; José Martínez; Hiltrud Nieberg; Monika Pischetsrieder; Matin Qaim; Julia Christiane Schmid; F. Taube; Peter Weingarten",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.12767/buel.vi230.308",
+    "id": "W3083481404",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W3083481404",
+    "title": "Politik für eine nachhaltigere Ernährung: Eine integrierte Ernährungspolitik entwickeln und faire Ernährungsbedingungen gestalten.",
+    "url": "https://doi.org/10.12767/buel.vi230.308",
+    "year": 2020
+  },
+  {
     "authors": "Mohamed Samy‐Kamal",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -1512,19 +1680,6 @@
     "source_url": "https://openalex.org/W3000024512",
     "title": "Mesocentrotus franciscanus and Strongylocentrotus purpuratus",
     "url": "https://doi.org/10.1016/b978-0-12-819570-3.00032-9",
-    "year": 2020
-  },
-  {
-    "authors": "Monique Couture",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.25710/hhw5-fc90",
-    "id": "W2404474121",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2404474121",
-    "title": "Leveraging Legitimacy: How Alaska Circumvented Salmon Sustainability By Creating Their Own Eco-Label",
-    "url": "https://doi.org/10.25710/hhw5-fc90",
     "year": 2020
   },
   {
@@ -1619,29 +1774,16 @@
     "year": 2020
   },
   {
-    "authors": "Vanessa Cedeno-Mieles; Zhihao Hu; Yihui Ren; Xinwei Deng; Noshir Contractor; Saliya Ekanayake; Joshua M. Epstein; Brian J. Goode; Gizem Korkmaz; Chris J. Kuhlman; Dustin Machi; Michael Walton Macy; MADHAV V. MARATHE; Naren Ramakrishnan; Parang Saraf; Nathan Self",
+    "authors": "Henrik Christiansen",
     "cites_dois": [
-      "10.1371/journal.pone.0043765"
+      "10.1016/j.ecolmodel.2008.06.011"
     ],
-    "doi": "10.1371/journal.pone.0242453",
-    "id": "W3109815568",
+    "doi": "",
+    "id": "W3028107958",
     "source": "OpenAlex",
-    "source_url": "https://openalex.org/W3109815568",
-    "title": "Data analysis and modeling pipelines for controlled networked social science experiments",
-    "url": "https://doi.org/10.1371/journal.pone.0242453",
-    "year": 2020
-  },
-  {
-    "authors": "Shivesh Kishore Karan; Lorie Hamelin",
-    "cites_dois": [
-      "10.1371/journal.pone.0186309"
-    ],
-    "doi": "10.1016/j.resconrec.2020.105211",
-    "id": "W3093274793",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W3093274793",
-    "title": "Crop residues are a key feedstock to bioeconomy but available methods for their estimation are highly uncertain",
-    "url": "https://doi.org/10.1016/j.resconrec.2020.105211",
+    "source_url": "https://openalex.org/W3028107958",
+    "title": "Connectiviteit en evolutie van vissen in de Zuidelijke Oceaan – van soorten tot populaties",
+    "url": "https://openalex.org/W3028107958",
     "year": 2020
   },
   {
@@ -1666,8 +1808,21 @@
     "id": "W3048573078",
     "source": "OpenAlex",
     "source_url": "https://openalex.org/W3048573078",
-    "title": "Blue Economy and Tourism",
+    "title": "Blue Economy and Tourism: Is There a Potential to Create Sustainable Jobs?",
     "url": "https://doi.org/10.4018/978-1-7998-4318-4.ch012",
+    "year": 2020
+  },
+  {
+    "authors": "Catherine Alves",
+    "cites_dois": [
+      "10.1016/j.marpol.2017.01.024"
+    ],
+    "doi": "10.17615/9f51-jw21",
+    "id": "W3181020760",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W3181020760",
+    "title": "Assessment of reef and fisheries management in Belize using a social-ecological systems approach",
+    "url": "https://doi.org/10.17615/9f51-jw21",
     "year": 2020
   },
   {
@@ -1681,71 +1836,6 @@
     "source_url": "https://openalex.org/W3028059869",
     "title": "Are media messages to consume more under‐utilized seafood species reliable?",
     "url": "https://doi.org/10.1111/faf.12467",
-    "year": 2020
-  },
-  {
-    "authors": "Petra Kašparová; Eva Vaňková; Lada Brazdova; Kristýna Lokočová; Olga Maťátková; Jan Masák",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1016/j.micpath.2020.104632",
-    "id": "W3108323833",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W3108323833",
-    "title": "Antibiofilm agent pterostilbene is able to enhance antibiotics action against Staphylococcus epidermidis",
-    "url": "https://doi.org/10.1016/j.micpath.2020.104632",
-    "year": 2020
-  },
-  {
-    "authors": "Ashleigh Arton; Anthony Leiman; Gillian Petrokofsky; Hilde Toonen; Catherine Longo",
-    "cites_dois": [
-      "10.1016/j.marpol.2015.11.010"
-    ],
-    "doi": "10.6084/m9.figshare.12061893",
-    "id": "W4394175660",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W4394175660",
-    "title": "Additional file 8 of What do we know about the impacts of the Marine Stewardship Council seafood ecolabelling program? A systematic map",
-    "url": "https://doi.org/10.6084/m9.figshare.12061893",
-    "year": 2020
-  },
-  {
-    "authors": "Ashleigh Arton; Anthony Leiman; Gillian Petrokofsky; Hilde Toonen; Catherine Longo",
-    "cites_dois": [
-      "10.1016/j.marpol.2015.11.010"
-    ],
-    "doi": "10.6084/m9.figshare.12061872",
-    "id": "W4394457525",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W4394457525",
-    "title": "Additional file 5 of What do we know about the impacts of the Marine Stewardship Council seafood ecolabelling program? A systematic map",
-    "url": "https://doi.org/10.6084/m9.figshare.12061872",
-    "year": 2020
-  },
-  {
-    "authors": "Ashleigh Arton; Anthony Leiman; Gillian Petrokofsky; Hilde Toonen; Catherine Longo",
-    "cites_dois": [
-      "10.1016/j.marpol.2015.11.010"
-    ],
-    "doi": "10.6084/m9.figshare.12061860",
-    "id": "W4394432145",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W4394432145",
-    "title": "Additional file 3 of What do we know about the impacts of the Marine Stewardship Council seafood ecolabelling program? A systematic map",
-    "url": "https://doi.org/10.6084/m9.figshare.12061860",
-    "year": 2020
-  },
-  {
-    "authors": "Ashleigh Arton; Anthony Leiman; Gillian Petrokofsky; Hilde Toonen; Catherine Longo",
-    "cites_dois": [
-      "10.1016/j.marpol.2015.11.010"
-    ],
-    "doi": "10.6084/m9.figshare.12061854",
-    "id": "W4394336999",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W4394336999",
-    "title": "Additional file 2 of What do we know about the impacts of the Marine Stewardship Council seafood ecolabelling program? A systematic map",
-    "url": "https://doi.org/10.6084/m9.figshare.12061854",
     "year": 2020
   },
   {
@@ -1853,7 +1943,20 @@
     "year": 2019
   },
   {
-    "authors": "Lorena Couce‐Montero; Villy Christensen A; Alberto Bilbao-Sieyro; Yeray Pérez González; David Jiménez‐Alvarado; José J. Castro",
+    "authors": "Jean‐Baptiste Jouffray",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W3010607218",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W3010607218",
+    "title": "The Anthropocene Ocean : Risks and opportunities for global sustainability",
+    "url": "https://openalex.org/W3010607218",
+    "year": 2019
+  },
+  {
+    "authors": "Lorena Couce‐Montero; Villy Christensen; Alberto Bilbao-Sieyro; Yeray Pérez González; David Jiménez‐Alvarado; José J. Castro",
     "cites_dois": [
       "10.1016/j.marpol.2017.01.024"
     ],
@@ -1902,6 +2005,19 @@
     "source_url": "https://openalex.org/W2949218453",
     "title": "Presence of organochlorine pollutants in fat and scats of pinnipeds from the Antarctic Peninsula and South Shetland Islands, and their relationship to trophic position",
     "url": "https://doi.org/10.1016/j.scitotenv.2019.06.122",
+    "year": 2019
+  },
+  {
+    "authors": "Chloe Beemer",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W2991359803",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2991359803",
+    "title": "Our Common Sea : Global Environmental Governance and The Marine Stewardship Council Story",
+    "url": "https://openalex.org/W2991359803",
     "year": 2019
   },
   {
@@ -1983,7 +2099,7 @@
     "year": 2019
   },
   {
-    "authors": "David R. Bryan; Michael W. Feeley; RS Nemeth; C Pollock; Jerald S. Ault",
+    "authors": "David R. Bryan; Michael W. Feeley; Richard S. Nemeth; Clayton G. Pollock; Jerald S. Ault",
     "cites_dois": [
       "10.1371/journal.pone.0186309"
     ],
@@ -2006,19 +2122,6 @@
     "source_url": "https://openalex.org/W2910591235",
     "title": "Experiments reveal limited top‐down control of key herbivores in southern California kelp forests",
     "url": "https://doi.org/10.1002/ecy.2625",
-    "year": 2019
-  },
-  {
-    "authors": "Демкин Владимир Петрович; S. V. Melnichuk; P. P. Shchetinin; Herman Kingma; Raymond van de Berg",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1007/s11182-019-01632-z",
-    "id": "W2922562206",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2922562206",
-    "title": "Electrophysical Properties and Determination of the Impedance of Vestibular Labyrinth Tissues",
-    "url": "https://doi.org/10.1007/s11182-019-01632-z",
     "year": 2019
   },
   {
@@ -2061,6 +2164,19 @@
     "year": 2019
   },
   {
+    "authors": "Daniel F. Viana; Stefan Gelcich; Eréndira Aceves‐Bueno; Becky Twohey; Steven D. Gaines",
+    "cites_dois": [
+      "10.1016/j.marpol.2017.01.024"
+    ],
+    "doi": "10.1111/cobi.13208",
+    "id": "W2909772698",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2909772698",
+    "title": "Design trade‐offs in rights‐based management of small‐scale fisheries",
+    "url": "https://doi.org/10.1111/cobi.13208",
+    "year": 2019
+  },
+  {
     "authors": "Nicolás L. Gutiérrez; Sarah R. Valencia; Trevor A. Branch; David J. Agnew; Julia K. Baum; Patricia L. Bianchi; Jorge Cornejo‐Donoso; Christopher Costello; Omar Defeo; Timothy E. Essington; Ray W. Hilborn; Daniel D. Hoggarth; Ashley Larsen; Chris Ninnes; Keith J. Sainsbury; Rebecca L. Selden; Seeta A. Sistla; Anthony D. M. Smith; Amanda Stern-Pirlot; Sarah J. Teck; James T. Thorson; Nicholas E. Williams; and the PLOS ONE Editors",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -2074,7 +2190,7 @@
     "year": 2019
   },
   {
-    "authors": "Amelia S. Wenger; Gabby N. Ahmadia; Jorge Gabriel Álvarez-Romero; Megan D. Barnes; Jessica L. Blythe; Jon Brodie; Jon Day; Helen  E. Fox; David Gill; Nicole Auil Gomez; Georgina Grace Gurney; Katherine E. Holmes; Stacy D. Jupiter; Joleah B. Lamb; Sangeeta Mangubhai; Elizabeth Matthews; Robert L. Pressey; Lida T. Teneva; Alexander Tewfik; Sue Wells; Emily S. Darling",
+    "authors": "Amelia S. Wenger; Gabby N. Ahmadia; Jorge Gabriel Álvarez-Romero; Megan D. Barnes; Jessica L. Blythe; Jon Brodie; Jon Day; Helen Fox; David Gill; Nicole Auil Gomez; Georgina Grace Gurney; Katherine E. Holmes; Stacy D. Jupiter; Joleah B. Lamb; Sangeeta Mangubhai; Elizabeth Matthews; Robert L. Pressey; Lida T. Teneva; Alexander Tewfik; Sue Wells; Emily S. Darling",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
@@ -2165,7 +2281,20 @@
     "year": 2019
   },
   {
-    "authors": "Ashleigh Arton; Anthony Leiman; Gillian Petrokofsky; Hilde Toonen; FRANCIS C. NEAT; Catherine Longo",
+    "authors": "R.C., Subramaniam,; Matthew H. Pinkerton; Jess Melbourne-Thomas; P.M. Corney; Kerrie M. Swadling; Patrice Pruvost",
+    "cites_dois": [
+      "10.1016/j.ecolmodel.2008.06.011"
+    ],
+    "doi": "",
+    "id": "W2982213176",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2982213176",
+    "title": "A mass-balanced ecosystem model for the Kerguelen Plateau",
+    "url": "https://openalex.org/W2982213176",
+    "year": 2019
+  },
+  {
+    "authors": "Ashleigh Arton; Anthony Leiman; Gillian Petrokofsky; Hilde Toonen; Francis C. Neat; Catherine Longo",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
@@ -2175,6 +2304,19 @@
     "source_url": "https://openalex.org/W4240185889",
     "title": "What do we know about the impacts of the Marine Stewardship Council seafood ecolabelling program? A systematic map protocol",
     "url": "https://doi.org/10.1186/s13750-018-0143-1",
+    "year": 2018
+  },
+  {
+    "authors": "Farnaz Farnia",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W2946394501",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2946394501",
+    "title": "Three Essays on the Impact of Non-Tariff Barriers and Voluntary Environmental Standards on International Trade",
+    "url": "https://openalex.org/W2946394501",
     "year": 2018
   },
   {
@@ -2201,6 +2343,19 @@
     "source_url": "https://openalex.org/W2801314664",
     "title": "The role of corporate social responsibility in creating a Seussian world of seafood sustainability",
     "url": "https://doi.org/10.1111/faf.12289",
+    "year": 2018
+  },
+  {
+    "authors": "Rasmus Tröster",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.18725/oparu-9546",
+    "id": "W2944566772",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2944566772",
+    "title": "The design of voluntary sustainability certification schemes and the role of stakeholder views : insights from the sector of mineral resources",
+    "url": "https://doi.org/10.18725/oparu-9546",
     "year": 2018
   },
   {
@@ -2269,6 +2424,19 @@
     "year": 2018
   },
   {
+    "authors": "Niklas Wehner",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W2940858611",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2940858611",
+    "title": "Sustainability Certification Goes Blockchain",
+    "url": "https://openalex.org/W2940858611",
+    "year": 2018
+  },
+  {
     "authors": "Lincoln Christopher Wood; Jason X. Wang; Linh Nguyen Khanh Duong; Torsten Reiners; Rikki Smith",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -2292,6 +2460,19 @@
     "source_url": "https://openalex.org/W2886542207",
     "title": "Spatial and temporal dynamics of the Antarctic krill fishery in fishing hotspots in the Bransfield Strait and South Shetland Islands",
     "url": "https://doi.org/10.1016/j.fishres.2018.07.020",
+    "year": 2018
+  },
+  {
+    "authors": "Philip D. Lamb",
+    "cites_dois": [
+      "10.1016/j.ecolmodel.2008.06.011"
+    ],
+    "doi": "",
+    "id": "W2937445270",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2937445270",
+    "title": "Resolving the role of jellyfish in marine food webs",
+    "url": "https://openalex.org/W2937445270",
     "year": 2018
   },
   {
@@ -2334,7 +2515,7 @@
     "year": 2018
   },
   {
-    "authors": "Eréndira Aceves‐Bueno; BS Halpern",
+    "authors": "Eréndira Aceves‐Bueno; Benjamin S. Halpern",
     "cites_dois": [
       "10.1016/j.marpol.2017.01.024"
     ],
@@ -2407,12 +2588,12 @@
     "id": "W2781973677",
     "source": "OpenAlex",
     "source_url": "https://openalex.org/W2781973677",
-    "title": "Eco-Labels and the Supply Chain",
+    "title": "Eco-Labels and the Supply Chain: A Consumer-Oriented Perspective on Supply Activities",
     "url": "https://doi.org/10.4018/978-1-5225-5273-4.ch006",
     "year": 2018
   },
   {
-    "authors": "Henrik Christiansen; Agnès Dettaı̈; Franz M. Heindler; Martin A. Collins; Guy Duhamel; Mélyne Hautecœur; Dirk Steinke; Filip A. M. Volckaert; Anton Van de Putte",
+    "authors": "Henrik Christiansen; Agnès Dettaï; Franz M. Heindler; Martin A. Collins; Guy Duhamel; Mélyne Hautecœur; Dirk Steinke; Filip A. M. Volckaert; Anton Van de Putte",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
     ],
@@ -2425,16 +2606,16 @@
     "year": 2018
   },
   {
-    "authors": "Daniel F. Viana; Stefan Gelcich; Eréndira Aceves‐Bueno; Becky Twohey; Steven D. Gaines",
+    "authors": "Henrik Christiansen; Agnès Dettaï; Franz M. Heindler; Martin A. Collins; Guy Duhamel; Mélyne Hautecœur; Dirk Steinke; Filip A. M. Volckaert; Anton Van de Putte",
     "cites_dois": [
-      "10.1016/j.marpol.2017.01.024"
+      "10.1016/j.ecolmodel.2008.06.011"
     ],
-    "doi": "10.1111/cobi.13208",
-    "id": "W2909772698",
+    "doi": "10.3389/fevo.2018.00162",
+    "id": "W2899061904",
     "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2909772698",
-    "title": "Design trade‐offs in rights‐based management of small‐scale fisheries",
-    "url": "https://doi.org/10.1111/cobi.13208",
+    "source_url": "https://openalex.org/W2899061904",
+    "title": "Corrigendum: Diversity of Mesopelagic Fishes in the Southern Ocean – A Phylogeographic Perspective Using DNA Barcoding",
+    "url": "https://doi.org/10.3389/fevo.2018.00162",
     "year": 2018
   },
   {
@@ -2464,16 +2645,16 @@
     "year": 2018
   },
   {
-    "authors": "Iana Salim; Lucía Lijó; Marı́a Teresa Moreira; Gumersindo Feijóo",
+    "authors": "David P. Argue",
     "cites_dois": [
-      "10.1371/journal.pone.0186309"
+      "10.1371/journal.pone.0043765"
     ],
-    "doi": "10.1007/978-981-13-2457-4_1",
-    "id": "W2892064732",
+    "doi": "",
+    "id": "W2910128723",
     "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2892064732",
-    "title": "Addressing Environmental Criteria and Energy Footprint in the Selection of Feedstocks for Bioenergy Production",
-    "url": "https://doi.org/10.1007/978-981-13-2457-4_1",
+    "source_url": "https://openalex.org/W2910128723",
+    "title": "An assessment of the biological and socio-economic feasibility for successful culturing of the Iceland Scallop (Chlamys islandica) in the Westfjords of Iceland",
+    "url": "https://openalex.org/W2910128723",
     "year": 2018
   },
   {
@@ -2516,7 +2697,7 @@
     "year": 2017
   },
   {
-    "authors": "Chin-Hwa Jenny Sun; Fu‐Sung Chiang; Matthew Owens; Dale Squires",
+    "authors": "Chin-Hwa Jenny Sun; Fu‐Sung Chiang; Matthew Owens; Dale E. Squires",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
@@ -2529,29 +2710,16 @@
     "year": 2017
   },
   {
-    "authors": "Thomas Cherico Wanger; Lochran W. Traill; Rosie Cooney; Jonathan R. Rhodes; Teja Tscharntke",
+    "authors": "Kate Barley Kincaid",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
-    "doi": "10.1038/s41559-017-0387-0",
-    "id": "W2770516609",
+    "doi": "",
+    "id": "W2809186965",
     "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2770516609",
-    "title": "Trophy hunting certification",
-    "url": "https://doi.org/10.1038/s41559-017-0387-0",
-    "year": 2017
-  },
-  {
-    "authors": "Charlette Tiloke; Anil Amichund Chuturgoon",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1007/978-981-10-5511-9_13",
-    "id": "W2758300428",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2758300428",
-    "title": "The Antiproliferative and Antibacterial Effect of Moringa oleifera-Mediated Gold Nanoparticles: A Review",
-    "url": "https://doi.org/10.1007/978-981-10-5511-9_13",
+    "source_url": "https://openalex.org/W2809186965",
+    "title": "The role of closed areas in marine ecosystem management",
+    "url": "https://openalex.org/W2809186965",
     "year": 2017
   },
   {
@@ -2607,6 +2775,32 @@
     "year": 2017
   },
   {
+    "authors": "Nicolás L. Gutiérrez",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.1080/03632415.2017.1383904",
+    "id": "W2773519379",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2773519379",
+    "title": "Harnessing Citizenry Awareness and Technology to Improve Fisheries Information: The Power of Data",
+    "url": "https://doi.org/10.1080/03632415.2017.1383904",
+    "year": 2017
+  },
+  {
+    "authors": "Giulia Sandalli",
+    "cites_dois": [
+      "10.1016/j.marpol.2015.11.010"
+    ],
+    "doi": "",
+    "id": "W2729572043",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2729572043",
+    "title": "Fishing Enterprises towards sustainable fisheries in the EU's reform of the Common Fisheries Policy",
+    "url": "https://openalex.org/W2729572043",
+    "year": 2017
+  },
+  {
     "authors": "Troels Jacob Hegland",
     "cites_dois": [
       "10.1016/j.marpol.2015.11.010"
@@ -2646,16 +2840,29 @@
     "year": 2017
   },
   {
-    "authors": "Mathieu Colléter; Audrey Valls; Jérôme Guitton; Lyne G. Morissette; Francisco Arreguı́n-Sánchez; Villy Christensen A; Didier Gascuel; Daniel F Pauly",
+    "authors": "Miguel Gomis Balestreri",
     "cites_dois": [
-      "10.1016/j.ecolmodel.2008.06.011"
+      "10.1016/j.marpol.2015.11.010"
     ],
-    "doi": "10.14288/1.0354309",
-    "id": "W112103770",
+    "doi": "10.13140/rg.2.2.28406.10564",
+    "id": "W2905160755",
     "source": "OpenAlex",
-    "source_url": "https://openalex.org/W112103770",
-    "title": "EcoBase : A Repository Solution to Gather and Communicate Information from EwE Models",
-    "url": "https://doi.org/10.14288/1.0354309",
+    "source_url": "https://openalex.org/W2905160755",
+    "title": "El cambio en las políticas públicas medioambientales desde el neo-institucionalismo transaccional: el caso de la política pesquera común",
+    "url": "https://doi.org/10.13140/rg.2.2.28406.10564",
+    "year": 2017
+  },
+  {
+    "authors": "Abby Newman",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W2793071807",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2793071807",
+    "title": "Eat with a Porpoise: Measuring the Effectiveness of Seafood Certification & Rating System Programs to Inform a Vaquita-Friendly Seafood Market",
+    "url": "https://openalex.org/W2793071807",
     "year": 2017
   },
   {
@@ -2672,7 +2879,7 @@
     "year": 2017
   },
   {
-    "authors": "Louise S. L. Teh; William W. L. Cheung; Villy Christensen A; UR Sumaila",
+    "authors": "Louise Teh; William W. L. Cheung; Villy Christensen; U. Rashid Sumaila",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
@@ -2709,6 +2916,19 @@
     "title": "A Review of the Papua New Guinea Marine Aquarium Fishery",
     "url": "https://doi.org/10.25903/hzgj-qm75",
     "year": 2017
+  },
+  {
+    "authors": "Sarah Tetley",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W2401874089",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2401874089",
+    "title": "Why the Big 5? : understanding UK seafood consumer behaviour",
+    "url": "https://openalex.org/W2401874089",
+    "year": 2016
   },
   {
     "authors": "Nicolás L. Gutiérrez; Omar Defeo; Simon R. Bush; Doug S Butterworth; Cathy A. Roheim; André Eric Punt",
@@ -2776,19 +2996,6 @@
     "year": 2016
   },
   {
-    "authors": "Antonio Varriale; Karine Bonnot; Sergio Peransı́; Andrea Scala; Sabato D’Auria",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1016/j.colsurfb.2016.08.051",
-    "id": "W2518228299",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2518228299",
-    "title": "Self-oriented monolayer immobilization of ovalbumin and B. cereus antibody molecules on a chemically modified surface of silicon nitride fosters the enhancement of capture of bio-agents",
-    "url": "https://doi.org/10.1016/j.colsurfb.2016.08.051",
-    "year": 2016
-  },
-  {
     "authors": "Georgina Cairns; Marisa de Andrade; Jane Landon",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -2841,6 +3048,33 @@
     "year": 2016
   },
   {
+    "authors": "Monique Couture",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.25710/hhw5-fc90",
+    "id": "W2404474121",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2404474121",
+    "title": "Leveraging Legitimacy: How Alaska Circumvented Salmon Sustainability By Creating Their Own Eco-Label",
+    "url": "https://doi.org/10.25710/hhw5-fc90",
+    "year": 2016
+  },
+  {
+    "authors": "Malin Jonell",
+    "cites_dois": [
+      "10.1016/j.marpol.2015.11.010",
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.13140/rg.2.2.18321.43365",
+    "id": "W2525034631",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2525034631",
+    "title": "Kind of turquoise - Effects of seafood eco-certification and sustainable consumption",
+    "url": "https://doi.org/10.13140/rg.2.2.18321.43365",
+    "year": 2016
+  },
+  {
     "authors": "Lynda M. Bellchambers; Emily Fisher; Alastair V. Harry; Kendra L. Thomas Travaille",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -2854,6 +3088,19 @@
     "year": 2016
   },
   {
+    "authors": "Rafael Bañón Díaz",
+    "cites_dois": [
+      "10.1111/j.1439-0485.2010.00372.x"
+    ],
+    "doi": "10.35869/11093/637",
+    "id": "W7160197209",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W7160197209",
+    "title": "Ictiofauna del Banco de Galicia : composición taxonómica y aspectos biogeográficos",
+    "url": "https://doi.org/10.35869/11093/637",
+    "year": 2016
+  },
+  {
     "authors": "Megan Bailey; Simon R. Bush; Peter J. M. Oosterveer; Laksmi Larastiti",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -2864,6 +3111,19 @@
     "source_url": "https://openalex.org/W2200175195",
     "title": "Fishers, Fair Trade, and finding middle ground",
     "url": "https://doi.org/10.1016/j.fishres.2015.11.027",
+    "year": 2016
+  },
+  {
+    "authors": "Andrew B. Gray",
+    "cites_dois": [
+      "10.1111/j.1439-0485.2010.00372.x"
+    ],
+    "doi": "",
+    "id": "W2781387413",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2781387413",
+    "title": "Fine Scale Movement of the Lustrous Pomfret (Eumegistus Illustris) at Cross Seamount",
+    "url": "https://openalex.org/W2781387413",
     "year": 2016
   },
   {
@@ -2919,6 +3179,19 @@
     "year": 2016
   },
   {
+    "authors": "Krystyna Swiderska; A. R. Mead; GM Dutfield; Alejandro Argumedo",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W2620260081",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2620260081",
+    "title": "Designing a labelling system for biocultural heritage-based products",
+    "url": "https://openalex.org/W2620260081",
+    "year": 2016
+  },
+  {
     "authors": "Susan Gregory; Martin A. Collins; Mark Belchier",
     "cites_dois": [
       "10.1111/j.1439-0485.2010.00372.x"
@@ -2932,16 +3205,16 @@
     "year": 2016
   },
   {
-    "authors": "Cristina Lao‐Peregrín; J. J. Ballesteros; Miriam Fernández; Alfonsa Zamora‐Moratalla; Ana Saavedra; María Gómez-Lázaro; Esther Pérez‐Navarro; Deborah Jane Burks; Eduardo Daniel Martín",
+    "authors": "",
     "cites_dois": [
-      "10.1371/journal.pone.0043765"
+      "10.1111/j.1439-0485.2010.00372.x"
     ],
-    "doi": "10.1111/adb.12433",
-    "id": "W2482574747",
+    "doi": "10.1093/icesjms/fsv263",
+    "id": "W4242762589",
     "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2482574747",
-    "title": "Caffeine‐mediated BDNF release regulates long‐term synaptic plasticity through activation of IRS2 signaling",
-    "url": "https://doi.org/10.1111/adb.12433",
+    "source_url": "https://openalex.org/W4242762589",
+    "title": "Complete issue pdf 73_suppl_1",
+    "url": "https://doi.org/10.1093/icesjms/fsv263",
     "year": 2016
   },
   {
@@ -2958,7 +3231,7 @@
     "year": 2016
   },
   {
-    "authors": "L. M. Bellchambers; D.J. Gaughan; Brent S. Wise; G. Jackson; Warrick J. Fletcher",
+    "authors": "Lynda M. Bellchambers; D.J. Gaughan; Brent S. Wise; G. Jackson; W. J. Fletcher",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
@@ -2968,6 +3241,20 @@
     "source_url": "https://openalex.org/W2486408657",
     "title": "Adopting Marine Stewardship Council certification of Western Australian fisheries at a jurisdictional level: The benefits and challenges",
     "url": "https://doi.org/10.1016/j.fishres.2016.07.014",
+    "year": 2016
+  },
+  {
+    "authors": "Meghan E. Borland",
+    "cites_dois": [
+      "10.1016/j.marpol.2015.11.010",
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W2606708581",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2606708581",
+    "title": "A tale of two standards: A case study of the Fair Trade certified Maluku handline caught tuna (Thunnus albacares) fishery [graduate project].",
+    "url": "https://openalex.org/W2606708581",
     "year": 2016
   },
   {
@@ -3001,25 +3288,25 @@
     "cites_dois": [
       "10.1111/j.1439-0485.2010.00372.x"
     ],
-    "doi": "10.26686/wgtn.17013338.v1",
+    "doi": "10.26686/wgtn.17013338",
     "id": "W2265694388",
     "source": "OpenAlex",
     "source_url": "https://openalex.org/W2265694388",
     "title": "Using catch-per-unit-effort data to solve spatial problems in Orange Roughy abundance estimates",
-    "url": "https://doi.org/10.26686/wgtn.17013338.v1",
+    "url": "https://doi.org/10.26686/wgtn.17013338",
     "year": 2015
   },
   {
-    "authors": "Max Schofield",
+    "authors": "Audrey Valls",
     "cites_dois": [
-      "10.1111/j.1439-0485.2010.00372.x"
+      "10.1016/j.ecolmodel.2008.06.011"
     ],
-    "doi": "10.26686/wgtn.17013338",
-    "id": "W4235012555",
+    "doi": "10.14288/1.0167272",
+    "id": "W2343485491",
     "source": "OpenAlex",
-    "source_url": "https://openalex.org/W4235012555",
-    "title": "Using catch-per-unit-effort data to solve spatial problems in Orange Roughy abundance estimates",
-    "url": "https://doi.org/10.26686/wgtn.17013338",
+    "source_url": "https://openalex.org/W2343485491",
+    "title": "Understanding, modeling and predicting trophic interactions between marine species",
+    "url": "https://doi.org/10.14288/1.0167272",
     "year": 2015
   },
   {
@@ -3033,6 +3320,19 @@
     "source_url": "https://openalex.org/W1908899612",
     "title": "Understanding socio-ecological drivers of spatial allocation choice in a multi-species artisanal fishery: A Bayesian network modeling approach",
     "url": "https://doi.org/10.1016/j.marpol.2015.09.003",
+    "year": 2015
+  },
+  {
+    "authors": "Sarah M Collings",
+    "cites_dois": [
+      "10.1016/j.ecolmodel.2008.06.011"
+    ],
+    "doi": "",
+    "id": "W2396791323",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2396791323",
+    "title": "Trophic-based analyses of the Scotia Sea ecosystem with an examination of the effects of some data limitations and uncertainties",
+    "url": "https://openalex.org/W2396791323",
     "year": 2015
   },
   {
@@ -3062,7 +3362,7 @@
     "year": 2015
   },
   {
-    "authors": "Malcolm R. Clark; Franziska Althaus; Thomas A. Schlacher; Alan Williams; David A. Bowden; Ashley Alun Rowden",
+    "authors": "Malcolm Ross Clark; Franziska Althaus; Thomas A. Schlacher; Alan Williams; David A. Bowden; Ashley Alun Rowden",
     "cites_dois": [
       "10.1111/j.1439-0485.2010.00372.x"
     ],
@@ -3072,19 +3372,6 @@
     "source_url": "https://openalex.org/W2145594405",
     "title": "The impacts of deep-sea fisheries on benthic communities: a review",
     "url": "https://doi.org/10.1093/icesjms/fsv123",
-    "year": 2015
-  },
-  {
-    "authors": "Nirav Maniar; Aaron J. E. Bach; Ian B. Stewart; Joseph T. Costello",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1016/j.jtherbio.2015.01.008",
-    "id": "W2027742698",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2027742698",
-    "title": "The effect of using different regions of interest on local and mean skin temperature",
-    "url": "https://doi.org/10.1016/j.jtherbio.2015.01.008",
     "year": 2015
   },
   {
@@ -3127,7 +3414,7 @@
     "year": 2015
   },
   {
-    "authors": "Frank Asche; Thomas A. Larsen; Martin D. Smith; Geir Sogn‐Grundvåg; James A. Young",
+    "authors": "Frank Asche; Thomas Andre Larsen; Martin D. Smith; Geir Sogn‐Grundvåg; James A. Young",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
@@ -3150,19 +3437,6 @@
     "source_url": "https://openalex.org/W2018258631",
     "title": "Picoplankton and nanoplankton variability in an Antarctic shallow coastal zone (Admiralty Bay) during the austral summer of 2010/2011",
     "url": "https://doi.org/10.1007/s00300-015-1692-1",
-    "year": 2015
-  },
-  {
-    "authors": "Pedro Abellán; Martina Carrete; José D. Anadón; Laura Cardador; José Luis Tella",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1111/ddi.12403",
-    "id": "W2179421337",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2179421337",
-    "title": "Non‐random patterns and temporal trends (1912–2012) in the transport, introduction and establishment of exotic birds in Spain and Portugal",
-    "url": "https://doi.org/10.1111/ddi.12403",
     "year": 2015
   },
   {
@@ -3231,6 +3505,32 @@
     "year": 2015
   },
   {
+    "authors": "Anna Berkmann",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W1872530716",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W1872530716",
+    "title": "Greening Potentials and Limits of Eco-Labelling Schemes in the EU : A policy evaluation with a focus on small firms in the German coffee-processing sector",
+    "url": "https://openalex.org/W1872530716",
+    "year": 2015
+  },
+  {
+    "authors": "Miriam Greenwood",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W2263481998",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2263481998",
+    "title": "Governance and change in the British seafood supply chain 1950 to 2013",
+    "url": "https://openalex.org/W2263481998",
+    "year": 2015
+  },
+  {
     "authors": "Lynda M. Bellchambers; Bruce F. Phillips; Mónica Pérez‐Ramírez",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -3283,6 +3583,19 @@
     "year": 2015
   },
   {
+    "authors": "Eduardo Javier Vanegas Padilla; Ariel José Aguilar; Haroldo Haroldo Argeñal Fonseca",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "10.22004/ag.econ.197834",
+    "id": "W2267845057",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2267845057",
+    "title": "Evaluación de la Concentración de Proteína y Metabolitos Libres en el Rio Estero Real y su Relación con los Parámetros Fisicoquímicos, en el Periodo Noviembre 2013 - Abril 2014.",
+    "url": "https://doi.org/10.22004/ag.econ.197834",
+    "year": 2015
+  },
+  {
     "authors": "Rebecca Chaplin‐Kramer; Malin Jonell; Anne D. Guerry; Éric F. Lambin; Alexis J. Morgan; Derric N. Pennington; Nathan Smith; Jane Atkins Franch; Stephen Polasky",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -3296,7 +3609,7 @@
     "year": 2015
   },
   {
-    "authors": "Mónica Pérez‐Ramírez; Marco Antonio Almendarez-Hernández; Gerzaín Avilés-Polanco; Luis Felipe Beltrán‐Morales",
+    "authors": "Mónica Pérez‐Ramírez; Marco Antonio Almendarez-Hernández; Gerzaín Avilés-Polanco; Luís Felipe Beltrán-Morales",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
@@ -3335,19 +3648,6 @@
     "year": 2015
   },
   {
-    "authors": "Aaron J. E. Bach; Ian B. Stewart; Alice E. Disher; Joseph T. Costello",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1371/journal.pone.0117907",
-    "id": "W1585843179",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W1585843179",
-    "title": "A Comparison between Conductive and Infrared Devices for Measuring Mean Skin Temperature at Rest, during Exercise in the Heat, and Recovery",
-    "url": "https://doi.org/10.1371/journal.pone.0117907",
-    "year": 2015
-  },
-  {
     "authors": "Steven J. Cooke; Robert Arlinghaus; D. M. Bartley; T. Douglas Beard; I. G. Cowx; Tim Essington; Olaf P. Jensen; Abigail J. Lynch; William W. L. Taylor; Reg A. Watson",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -3374,7 +3674,7 @@
     "year": 2014
   },
   {
-    "authors": "Jock W. Young; Brian P. V. Hunt; Timothée R. Cook; Joel K. Llopiz; Elliott Lee Hazen; Heidi Pethybridge; Daniela M. Ceccarelli; Anne Lorrain; Robert J. Olson; Valérie Allain; Christophe Eugène Menkès; Toby A. Patterson; Simon Nicol; Patrick Lehodey; Rudy J. Kloser; Haritz Arrizabalaga; C. Anela Choy",
+    "authors": "Jock W. Young; Brian P. V. Hunt; Timothée R. Cook; Joel K. Llopiz; Elliott Lee Hazen; Heidi Pethybridge; Daniela M. Ceccarelli; Anne Lorrain; RJ Olson; Valérie Allain; Christophe Menkès; Toby A. Patterson; Simon Nicol; Patrick Lehodey; Rudy J. Kloser; Haritz Arrizabalaga; C. Anela Choy",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
     ],
@@ -3439,7 +3739,7 @@
     "year": 2014
   },
   {
-    "authors": "Frank Asche; Thomas Aagaard Larsen; Martin D. Smith; Geir Sogn‐Grundvåg; James A. Young",
+    "authors": "Frank Asche; Thomas Andre Larsen; Martin D. Smith; Geir Sogn‐Grundvåg; James A. Young",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
@@ -3465,6 +3765,19 @@
     "year": 2014
   },
   {
+    "authors": "Henrik Gislason; Jørgen Dalskov; Grete E. Dinesen; Josefine Egekvist; Ole Ritzau Eigaard; Niels Jepsen; Finn Larsen; Louise K. Poulsen; Thomas Kirk Sørensen; Erik Hoffmann",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W2597082480",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2597082480",
+    "title": "Miljøskånsomhed og økologisk bæredygtighed i dansk fiskeri",
+    "url": "https://openalex.org/W2597082480",
+    "year": 2014
+  },
+  {
     "authors": "Nicole Portley; Harold J. Geiger",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -3475,19 +3788,6 @@
     "source_url": "https://openalex.org/W1998192531",
     "title": "Limit Reference Points for Pacific Salmon Fisheries",
     "url": "https://doi.org/10.1080/02755947.2014.882453",
-    "year": 2014
-  },
-  {
-    "authors": "Peter A. Abrams",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1017/s0954102014000698",
-    "id": "W2117147052",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2117147052",
-    "title": "How precautionary is the policy governing the Ross Sea Antarctic toothfish ( Dissostichus mawsoni ) fishery? - ERRATUM",
-    "url": "https://doi.org/10.1017/s0954102014000698",
     "year": 2014
   },
   {
@@ -3540,19 +3840,6 @@
     "source_url": "https://openalex.org/W2091621944",
     "title": "Environmental Quality of Italian Marine Water by Means of Marine Strategy Framework Directive (MSFD) Descriptor 9",
     "url": "https://doi.org/10.1371/journal.pone.0108463",
-    "year": 2014
-  },
-  {
-    "authors": "Alexandre de Souza e Silva; Maria Paula Mota",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1007/s00726-014-1741-z",
-    "id": "W2049065222",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2049065222",
-    "title": "Effects of physical activity and training programs on plasma homocysteine levels: a systematic review",
-    "url": "https://doi.org/10.1007/s00726-014-1741-z",
     "year": 2014
   },
   {
@@ -3625,12 +3912,12 @@
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
-    "doi": "10.1007/s00267-013-0096-7",
+    "doi": "",
     "id": "W561879261",
     "source": "OpenAlex",
     "source_url": "https://openalex.org/W561879261",
     "title": "Broadening the perspective on seafood production : Life cycle thinking and fisheries management",
-    "url": "https://doi.org/10.1007/s00267-013-0096-7",
+    "url": "https://openalex.org/W561879261",
     "year": 2014
   },
   {
@@ -3647,7 +3934,20 @@
     "year": 2014
   },
   {
-    "authors": "L. Gurney; Evgeny A. Pakhomov; Villy Christensen A",
+    "authors": "L. Gurney",
+    "cites_dois": [
+      "10.1016/j.ecolmodel.2008.06.011"
+    ],
+    "doi": "10.14288/1.0165739",
+    "id": "W2285716511",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2285716511",
+    "title": "An ecosystem study of the Prince Edward Archipelago (Southern Ocean)",
+    "url": "https://doi.org/10.14288/1.0165739",
+    "year": 2014
+  },
+  {
+    "authors": "L. Gurney; Evgeny A. Pakhomov; Villy Christensen",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
     ],
@@ -3699,7 +3999,20 @@
     "year": 2014
   },
   {
-    "authors": "Joan Navarro; Marta Coll M; Christopher J. Somes; Robert J. Olson",
+    "authors": "Guy Duhamel; Percy Alexander Hulley; Romain Causse; Philippe Koubbi; Matteo Vacchi; Patrice Pruvost; Stéphanie Vigetta; Jean‐Olivier Irisson; Sophie Mormede; Mark Belchier; Agnès Dettaï; H. William Detrich; Julian Gutt; Chris D. Jones; Karl‐Hermann Kock; L.J. López-Abellán; Anton Van de Putte",
+    "cites_dois": [
+      "10.1016/j.ecolmodel.2008.06.011"
+    ],
+    "doi": "",
+    "id": "W1888029547",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W1888029547",
+    "title": "7. Biogeographic patterns of fish",
+    "url": "https://openalex.org/W1888029547",
+    "year": 2014
+  },
+  {
+    "authors": "Joan Navarro; Marta Coll; Christopher J. Somes; RJ Olson",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
     ],
@@ -3712,33 +4025,20 @@
     "year": 2013
   },
   {
-    "authors": "M. Cano Chacon",
+    "authors": "Katherine M. Dolmage",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
     ],
     "doi": "",
-    "id": "W2096361175",
+    "id": "W1827774559",
     "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2096361175",
-    "title": "The role of the information of the Marine Stewardship Council certification process in developing countries: A case study of two Mexico MSC fisheries certified in Mexico",
-    "url": "https://openalex.org/W2096361175",
+    "source_url": "https://openalex.org/W1827774559",
+    "title": "The market for sustainable seafood in Vancouver : an Ocean Wise assessment",
+    "url": "https://openalex.org/W1827774559",
     "year": 2013
   },
   {
-    "authors": "David J. Agnew; Nicolás L. Gutiérrez; Amanda Stern-Pirlot; Daniel D. Hoggarth",
-    "cites_dois": [
-      "10.1371/journal.pone.0043765"
-    ],
-    "doi": "10.1093/icesjms/fst091",
-    "id": "W2116263760",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W2116263760",
-    "title": "The MSC experience: developing an operational certification standard and a market incentive to improve fishery sustainability",
-    "url": "https://doi.org/10.1093/icesjms/fst091",
-    "year": 2013
-  },
-  {
-    "authors": "Héctor J. Pavés; Humberto E. González; Villy Christensen A",
+    "authors": "Héctor J. Pavés; Humberto E. González; Villy Christensen",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
     ],
@@ -3790,7 +4090,7 @@
     "year": 2013
   },
   {
-    "authors": "Tosca Ballerini; Eileen E. Hofmann; David G. Ainley; Kendra L. Daly; Marina Marrari; Christine A. Ribic; Walker O Jr Smith; John Hyslop Steele",
+    "authors": "Tosca Ballerini; Eileen E. Hofmann; David G. Ainley; Kendra L. Daly; Marina Marrari; Christine Ann Ribic; Walker O Jr Smith; John Hyslop Steele",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
     ],
@@ -3800,19 +4100,6 @@
     "source_url": "https://openalex.org/W2037316963",
     "title": "Productivity and linkages of the food web of the southern region of the western Antarctic Peninsula continental shelf",
     "url": "https://doi.org/10.1016/j.pocean.2013.11.007",
-    "year": 2013
-  },
-  {
-    "authors": "Andrea Isabel Varela Nayar",
-    "cites_dois": [
-      "10.1111/j.1439-0485.2010.00372.x"
-    ],
-    "doi": "10.26686/wgtn.17003845.v1",
-    "id": "W4225808262",
-    "source": "OpenAlex",
-    "source_url": "https://openalex.org/W4225808262",
-    "title": "Population Genetics of the Teleost Orange Roughy, Hoplostethus Atlanticus, and Insights into their Visual Adaptations to the Deep-Sea Environment",
-    "url": "https://doi.org/10.26686/wgtn.17003845.v1",
     "year": 2013
   },
   {
@@ -3907,6 +4194,19 @@
     "year": 2013
   },
   {
+    "authors": "Leonardo Ortega",
+    "cites_dois": [
+      "10.1371/journal.pone.0043765"
+    ],
+    "doi": "",
+    "id": "W3146432693",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W3146432693",
+    "title": "Efectos de la variabilidad climática y la pesca en ecosistemas costeros de América Latina",
+    "url": "https://openalex.org/W3146432693",
+    "year": 2013
+  },
+  {
     "authors": "Trevor A. Branch",
     "cites_dois": [
       "10.1371/journal.pone.0043765"
@@ -3946,6 +4246,19 @@
     "year": 2013
   },
   {
+    "authors": "Blanca Figuerola Balañá",
+    "cites_dois": [
+      "10.1016/j.ecolmodel.2008.06.011"
+    ],
+    "doi": "",
+    "id": "W155432968",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W155432968",
+    "title": "Biodiversity and Chemical ecology in Antarctic bryozoans = Biodiversitat i ecologia química de briozous antàrtics",
+    "url": "https://openalex.org/W155432968",
+    "year": 2013
+  },
+  {
     "authors": "W. Mather A. Carscallen; Tamara N. Romanuk",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
@@ -3959,7 +4272,7 @@
     "year": 2012
   },
   {
-    "authors": "Malcolm R. Clark; Thomas A. Schlacher; Ashley Alun Rowden; Karen I. Stocks; Mireille Consalvey",
+    "authors": "Malcolm Ross Clark; Thomas A. Schlacher; Ashley Alun Rowden; Karen I. Stocks; Mireille Consalvey",
     "cites_dois": [
       "10.1111/j.1439-0485.2010.00372.x"
     ],
@@ -4011,6 +4324,19 @@
     "year": 2012
   },
   {
+    "authors": "Carie Hoover",
+    "cites_dois": [
+      "10.1016/j.ecolmodel.2008.06.011"
+    ],
+    "doi": "10.14288/1.0105170",
+    "id": "W2337206575",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2337206575",
+    "title": "Effects of harvest and climate change on polar marine ecosystems : case studies from the Antarctic Peninsula and Hudson Bay",
+    "url": "https://doi.org/10.14288/1.0105170",
+    "year": 2012
+  },
+  {
     "authors": "Eugene J. Murphy; Rachel D. Cavanagh; Eileen E. Hofmann; Simeon L. Hill; Andrew John Constable; Daniel Pereira da Costa; Matthew H. Pinkerton; Nadine M. Johnston; Philip N. Trathan; John M. Klinck; Dieter A. Wolf-Gladrow; Kendra L. Daly; Maury Olivier; Scott C. Doney",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
@@ -4024,7 +4350,7 @@
     "year": 2012
   },
   {
-    "authors": "Dianne Margaret Tracey; Malcolm R. Clark; Owen F. Anderson; Susan W. Kim",
+    "authors": "Dianne Margaret Tracey; Malcolm Ross Clark; Owen F. Anderson; Susan W. Kim",
     "cites_dois": [
       "10.1111/j.1439-0485.2010.00372.x"
     ],
@@ -4037,7 +4363,7 @@
     "year": 2012
   },
   {
-    "authors": "Karen I. Stocks; Malcolm R. Clark; Ashley Alun Rowden; Mireille Consalvey; Thomas A. Schlacher",
+    "authors": "Karen I. Stocks; Malcolm Ross Clark; Ashley Alun Rowden; Mireille Consalvey; Thomas A. Schlacher",
     "cites_dois": [
       "10.1111/j.1439-0485.2010.00372.x"
     ],
@@ -4050,7 +4376,7 @@
     "year": 2012
   },
   {
-    "authors": "Marta Coll M; Joan Navarro; Robert J. Olson; Villy Christensen A",
+    "authors": "Marta Coll; Joan Navarro; Robert J. Olson; Villy Christensen",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
     ],
@@ -4089,6 +4415,32 @@
     "year": 2011
   },
   {
+    "authors": "Lauriana Lévy-Hartmann",
+    "cites_dois": [
+      "10.1111/j.1439-0485.2010.00372.x"
+    ],
+    "doi": "10.6098/2011ncal0037",
+    "id": "W653250661",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W653250661",
+    "title": "Identification génétique des populations ichtyques marines de Beryx splendens de la zone économique exclusive de la Nouvelle-Calédonie et comparatif à l'échelle interocéanique",
+    "url": "https://doi.org/10.6098/2011ncal0037",
+    "year": 2011
+  },
+  {
+    "authors": "Lena von Harbou",
+    "cites_dois": [
+      "10.1016/j.ecolmodel.2008.06.011"
+    ],
+    "doi": "",
+    "id": "W2247424837",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2247424837",
+    "title": "Trophodynamics of Salps in the Atlantic Southern Ocean",
+    "url": "https://openalex.org/W2247424837",
+    "year": 2010
+  },
+  {
     "authors": "Brian P. V. Hunt; Evgeny A. Pakhomov; Volker Siegel; Volker H. Strass; Boris Cisewski; Ulrich V. Bathmann",
     "cites_dois": [
       "10.1016/j.ecolmodel.2008.06.011"
@@ -4115,7 +4467,7 @@
     "year": 2010
   },
   {
-    "authors": "Ashley Alun Rowden; John F. Dower; Thomas A. Schlacher; Mireille Consalvey; Malcolm R. Clark",
+    "authors": "Ashley Alun Rowden; John F. Dower; Thomas A. Schlacher; Mireille Consalvey; Malcolm Ross Clark",
     "cites_dois": [
       "10.1111/j.1439-0485.2010.00372.x"
     ],
@@ -4128,7 +4480,20 @@
     "year": 2010
   },
   {
-    "authors": "Malcolm R. Clark; Franziska Althaus; Alan Williams; Edwin J. Niklitschek; Gui Manuel Machado Menezes; Nils-Roar Hareide; Philip J. H. Sutton; Ciarán O’Donnell",
+    "authors": "Tonie Leonora Torgrimsby",
+    "cites_dois": [
+      "10.1016/j.ecolmodel.2008.06.011"
+    ],
+    "doi": "",
+    "id": "W2462871300",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2462871300",
+    "title": "En undersøkelse av planktoniske protister og mageinnhold til antarktisk krill, Euphausia superba, i den atlantiske sektor i Sørishavet, ved bruk av ribosomalt DNA som markør og lysmikroskopi",
+    "url": "https://openalex.org/W2462871300",
+    "year": 2010
+  },
+  {
+    "authors": "Malcolm Ross Clark; Franziska Althaus; Alan Williams; Edwin J. Niklitschek; Gui Manuel Machado Menezes; Nils-Roar Hareide; Philip J. H. Sutton; Ciarán O’Donnell",
     "cites_dois": [
       "10.1111/j.1439-0485.2010.00372.x"
     ],

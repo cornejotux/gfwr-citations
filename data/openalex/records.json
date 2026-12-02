@@ -20,9 +20,19 @@
     "evidence": "OpenAlex fulltext.search: gfwr"
   },
   {
+    "id": "W7164481520",
+    "year": 2026,
+    "title": "DecarbonyT - R script",
+    "authors": "Tommaso Russo; Maria Silvia Labriola; Antonello Sala",
+    "doi": "10.5281/zenodo.20651409",
+    "url": "https://doi.org/10.5281/zenodo.20651409",
+    "status": "candidate",
+    "evidence": "OpenAlex fulltext.search: gfwr"
+  },
+  {
     "id": "W7167845424",
     "year": 2026,
-    "title": "Desafiando la tragedia de los comunes",
+    "title": "Desafiando la tragedia de los comunes: El experimento chino de Moratoria en aguas distantes como paradigma de sostenibilidad",
     "authors": "Juan Cruz Changazo",
     "doi": "10.64928/mzq2jg63",
     "url": "https://doi.org/10.64928/mzq2jg63",
@@ -52,7 +62,7 @@
   {
     "id": "W7203795120",
     "year": 2026,
-    "title": "Residency and Space Use of Endangered Smoothhound Sharks ( Mustelus mustelus ) in Relation to Marine Protection and Demersal Longline Fishing Along South Africa's South Coast",
+    "title": "Residency and Space Use of Endangered Smoothhound Sharks (Mustelus mustelus) in Relation to Marine Protection and Demersal Longline Fishing Along South Africa's South Coast",
     "authors": "Eugin Bornman; Taryn S. Murray; Neil Hammerschlag; Enrico Gennari",
     "doi": "10.1111/fme.70100",
     "url": "https://doi.org/10.1111/fme.70100",
@@ -62,7 +72,7 @@
   {
     "id": "W7203976387",
     "year": 2026,
-    "title": "oceandatr : An R Package to Acquire and Process Geospatial Ocean Data",
+    "title": "oceandatr: An R Package to Acquire and Process Geospatial Ocean Data",
     "authors": "Jason Flower; Echelle S. Burns; Daniel C. Dunn; Andy Estep; Jason D. Everett; Jeffrey O. Hanson; Sarah E. Lester; Anthony James Richardson",
     "doi": "10.1002/ece3.74211",
     "url": "https://doi.org/10.1002/ece3.74211",
@@ -73,9 +83,19 @@
     "id": "W7221143780",
     "year": 2026,
     "title": "Variable spatial management implications based on different seabird distribution and diversity metrics",
-    "authors": "Dawn R. Barlow; Lisa T. Ballance; William L. Kennerley; Rachael A. Orben; Leigh G. Torres",
+    "authors": "Dawn R. Barlow; Lisa Taylor Ballance; William L. Kennerley; Rachael A. Orben; Leigh G. Torres",
     "doi": "10.1002/eap.70327",
     "url": "https://doi.org/10.1002/eap.70327",
+    "status": "candidate",
+    "evidence": "OpenAlex fulltext.search: gfwr"
+  },
+  {
+    "id": "W7223532245",
+    "year": 2026,
+    "title": "Гибридная проверка сценариев использования: rule-based анализ, семантический NLP и онтологическое заземление LLM",
+    "authors": "Карпова Алина Вячеславовна; Ераносян Лилия Сергеевна",
+    "doi": "",
+    "url": "https://openalex.org/W7223532245",
     "status": "candidate",
     "evidence": "OpenAlex fulltext.search: gfwr"
   },
@@ -83,7 +103,7 @@
     "id": "W7223659914",
     "year": 2026,
     "title": "Beyond Boundaries—Satellite telemetry reveals regional movements and partial protection of oceanic manta rays (Mobula birostris) in the Mexican Pacific",
-    "authors": "Madalena Mesquitela Pereira Cabral; Carolina S. Marques; Joshua David Stewart; Edgar Mauricio Hoyos-Padilla; J. T. Ketchum",
+    "authors": "Madalena Mesquitela Pereira Cabral; Carolina S. Marques; Joshua David Stewart; Edgar Mauricio Hoyos-Padilla; James Thomas Ketchum",
     "doi": "10.1007/s00227-026-04970-y",
     "url": "https://doi.org/10.1007/s00227-026-04970-y",
     "status": "candidate",
@@ -96,6 +116,36 @@
     "authors": "Tommaso Russo; Maria Silvia Labriola; Carmen Ferrà; Anna Nora Tassetti; Luca Marsaglia; Sofia Rinalduzzi; Antonello Sala",
     "doi": "10.1038/s41597-026-08521-4",
     "url": "https://doi.org/10.1038/s41597-026-08521-4",
+    "status": "candidate",
+    "evidence": "OpenAlex fulltext.search: gfwr"
+  },
+  {
+    "id": "W7225034936",
+    "year": 2026,
+    "title": "Trawling pressure shapes the trophic ecology of a demersal benthic feeder in the Mediterranean Sea",
+    "authors": "Luca Caracausi; Zaira Da Ros; Davide Silvestri; Giacomo Milisenda; Manfredi Di Lorenzo; Maria Cristina Mangano; Emanuela Fanelli",
+    "doi": "10.1016/j.rsma.2026.105610",
+    "url": "https://doi.org/10.1016/j.rsma.2026.105610",
+    "status": "candidate",
+    "evidence": "OpenAlex fulltext.search: gfwr"
+  },
+  {
+    "id": "W7237062708",
+    "year": 2026,
+    "title": "Habitat selection differs between social and solitary foraging in a wide-ranging seabird",
+    "authors": "Evelyn Alexander; Bethany L. Clark; Kelly M. Atkins; Hannah Meinertzhagen; Liam P. Langley; John P.Y. Arnould; Melanie R. Wells; Lisa Morgan; Greg Morgan; Robin Freeman; Peter I. Miller; Paul G. Fernandes; Stephen C. Votier",
+    "doi": "10.1007/s00442-026-06016-y",
+    "url": "https://doi.org/10.1007/s00442-026-06016-y",
+    "status": "candidate",
+    "evidence": "OpenAlex fulltext.search: gfwr"
+  },
+  {
+    "id": "W7240552120",
+    "year": 2026,
+    "title": "Occurrence Download",
+    "authors": "GBIF.org User",
+    "doi": "10.15468/dl.w8ngnk",
+    "url": "https://doi.org/10.15468/dl.w8ngnk",
     "status": "candidate",
     "evidence": "OpenAlex fulltext.search: gfwr"
   },
@@ -148,26 +198,6 @@
     "url": "https://doi.org/10.1111/csp2.70216",
     "status": "verified_manually",
     "evidence": "https://conbio.onlinelibrary.wiley.com/doi/10.1111/csp2.70216"
-  },
-  {
-    "id": "W7117298794",
-    "year": 2025,
-    "title": "Isolation and molecular diagnosis of Heterorhabditis indica from soil and its efficiency of inducing resistance against root-knot nematodes on eggplant",
-    "authors": "Saad Tareq Abdul Malek; Sarah Tareq Hasan; Khalid M Al-Juhaishi",
-    "doi": "10.65395/252.730812",
-    "url": "https://doi.org/10.65395/252.730812",
-    "status": "candidate",
-    "evidence": "OpenAlex fulltext.search: gfwr"
-  },
-  {
-    "id": "W4394930372",
-    "year": 2024,
-    "title": "Fine-scale behaviour and population estimates suggest low exposure but do not exclude high sensitivity to bycatch for Endangered sooty albatrosses",
-    "authors": "Aymeric Fromant; Julien Collet; Cécile Vansteenberghe; Raphaël Musseau; Dominique P. Filippi; Karine Delord; Christophe Barbraud",
-    "doi": "10.1101/2024.04.14.589402",
-    "url": "https://doi.org/10.1101/2024.04.14.589402",
-    "status": "candidate",
-    "evidence": "OpenAlex fulltext.search: gfwr"
   },
   {
     "id": "W4402977695",

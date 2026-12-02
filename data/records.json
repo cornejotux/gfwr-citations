@@ -63,7 +63,7 @@
     "year": 2026
   },
   {
-    "authors": "Madalena Mesquitela Pereira Cabral; Carolina S. Marques; Joshua David Stewart; Edgar Mauricio Hoyos-Padilla; J. T. Ketchum",
+    "authors": "Madalena Mesquitela Pereira Cabral; Carolina S. Marques; Joshua David Stewart; Edgar Mauricio Hoyos-Padilla; James Thomas Ketchum",
     "doi": "10.1007/s00227-026-04970-y",
     "evidence": [
       {
@@ -126,6 +126,27 @@
     "year": 2026
   },
   {
+    "authors": "Tommaso Russo; Maria Silvia Labriola; Antonello Sala",
+    "doi": "10.5281/zenodo.20651409",
+    "evidence": [
+      {
+        "method": "api",
+        "note": "Registro bibliográfico obtenido de OpenAlex.",
+        "source": "OpenAlex",
+        "type": "discovery",
+        "url": "https://openalex.org/W7164481520"
+      }
+    ],
+    "id": "W7164481520",
+    "sources": [
+      "OpenAlex"
+    ],
+    "status": "candidate",
+    "title": "DecarbonyT - R script",
+    "url": "https://doi.org/10.5281/zenodo.20651409",
+    "year": 2026
+  },
+  {
     "authors": "Juan Cruz Changazo",
     "doi": "10.64928/mzq2jg63",
     "evidence": [
@@ -142,8 +163,29 @@
       "OpenAlex"
     ],
     "status": "candidate",
-    "title": "Desafiando la tragedia de los comunes",
+    "title": "Desafiando la tragedia de los comunes: El experimento chino de Moratoria en aguas distantes como paradigma de sostenibilidad",
     "url": "https://doi.org/10.64928/mzq2jg63",
+    "year": 2026
+  },
+  {
+    "authors": "Evelyn Alexander; Bethany L. Clark; Kelly M. Atkins; Hannah Meinertzhagen; Liam P. Langley; John P.Y. Arnould; Melanie R. Wells; Lisa Morgan; Greg Morgan; Robin Freeman; Peter I. Miller; Paul G. Fernandes; Stephen C. Votier",
+    "doi": "10.1007/s00442-026-06016-y",
+    "evidence": [
+      {
+        "method": "api",
+        "note": "Registro bibliográfico obtenido de OpenAlex.",
+        "source": "OpenAlex",
+        "type": "discovery",
+        "url": "https://openalex.org/W7237062708"
+      }
+    ],
+    "id": "W7237062708",
+    "sources": [
+      "OpenAlex"
+    ],
+    "status": "candidate",
+    "title": "Habitat selection differs between social and solitary foraging in a wide-ranging seabird",
+    "url": "https://doi.org/10.1007/s00442-026-06016-y",
     "year": 2026
   },
   {
@@ -178,6 +220,27 @@
     "title": "Integrating Local Ecological Knowledge and Fishing Effort Data to Inform Bycatch Management of Threatened Marine Fauna in Small-Scale Fisheries",
     "url": "https://doi.org/10.1111/ddi.70167",
     "year": "2026"
+  },
+  {
+    "authors": "GBIF.org User",
+    "doi": "10.15468/dl.w8ngnk",
+    "evidence": [
+      {
+        "method": "api",
+        "note": "Registro bibliográfico obtenido de OpenAlex.",
+        "source": "OpenAlex",
+        "type": "discovery",
+        "url": "https://openalex.org/W7240552120"
+      }
+    ],
+    "id": "W7240552120",
+    "sources": [
+      "OpenAlex"
+    ],
+    "status": "candidate",
+    "title": "Occurrence Download",
+    "url": "https://doi.org/10.15468/dl.w8ngnk",
+    "year": 2026
   },
   {
     "authors": "G Li; C Feng; Y Shi; K Jiang; S Yang",
@@ -229,12 +292,33 @@
       "OpenAlex"
     ],
     "status": "candidate",
-    "title": "Residency and Space Use of Endangered Smoothhound Sharks ( Mustelus mustelus ) in Relation to Marine Protection and Demersal Longline Fishing Along South Africa's South Coast",
+    "title": "Residency and Space Use of Endangered Smoothhound Sharks (Mustelus mustelus) in Relation to Marine Protection and Demersal Longline Fishing Along South Africa's South Coast",
     "url": "https://doi.org/10.1111/fme.70100",
     "year": 2026
   },
   {
-    "authors": "Dawn R. Barlow; Lisa T. Ballance; William L. Kennerley; Rachael A. Orben; Leigh G. Torres",
+    "authors": "Luca Caracausi; Zaira Da Ros; Davide Silvestri; Giacomo Milisenda; Manfredi Di Lorenzo; Maria Cristina Mangano; Emanuela Fanelli",
+    "doi": "10.1016/j.rsma.2026.105610",
+    "evidence": [
+      {
+        "method": "api",
+        "note": "Registro bibliográfico obtenido de OpenAlex.",
+        "source": "OpenAlex",
+        "type": "discovery",
+        "url": "https://openalex.org/W7225034936"
+      }
+    ],
+    "id": "W7225034936",
+    "sources": [
+      "OpenAlex"
+    ],
+    "status": "candidate",
+    "title": "Trawling pressure shapes the trophic ecology of a demersal benthic feeder in the Mediterranean Sea",
+    "url": "https://doi.org/10.1016/j.rsma.2026.105610",
+    "year": 2026
+  },
+  {
+    "authors": "Dawn R. Barlow; Lisa Taylor Ballance; William L. Kennerley; Rachael A. Orben; Leigh G. Torres",
     "doi": "10.1002/eap.70327",
     "evidence": [
       {
@@ -271,8 +355,29 @@
       "OpenAlex"
     ],
     "status": "candidate",
-    "title": "oceandatr : An R Package to Acquire and Process Geospatial Ocean Data",
+    "title": "oceandatr: An R Package to Acquire and Process Geospatial Ocean Data",
     "url": "https://doi.org/10.1002/ece3.74211",
+    "year": 2026
+  },
+  {
+    "authors": "Карпова Алина Вячеславовна; Ераносян Лилия Сергеевна",
+    "doi": "",
+    "evidence": [
+      {
+        "method": "api",
+        "note": "Registro bibliográfico obtenido de OpenAlex.",
+        "source": "OpenAlex",
+        "type": "discovery",
+        "url": "https://openalex.org/W7223532245"
+      }
+    ],
+    "id": "W7223532245",
+    "sources": [
+      "OpenAlex"
+    ],
+    "status": "candidate",
+    "title": "Гибридная проверка сценариев использования: rule-based анализ, семантический NLP и онтологическое заземление LLM",
+    "url": "https://openalex.org/W7223532245",
     "year": 2026
   },
   {
@@ -379,27 +484,6 @@
     "year": 2025
   },
   {
-    "authors": "Saad Tareq Abdul Malek; Sarah Tareq Hasan; Khalid M Al-Juhaishi",
-    "doi": "10.65395/252.730812",
-    "evidence": [
-      {
-        "method": "api",
-        "note": "Registro bibliográfico obtenido de OpenAlex.",
-        "source": "OpenAlex",
-        "type": "discovery",
-        "url": "https://openalex.org/W7117298794"
-      }
-    ],
-    "id": "W7117298794",
-    "sources": [
-      "OpenAlex"
-    ],
-    "status": "candidate",
-    "title": "Isolation and molecular diagnosis of Heterorhabditis indica from soil and its efficiency of inducing resistance against root-knot nematodes on eggplant",
-    "url": "https://doi.org/10.65395/252.730812",
-    "year": 2025
-  },
-  {
     "authors": "Walter Zupa; Pierluigi Carbonara; Isabella Bitetto; Michele Casini; Porzia Maiorano; Gianfranco D’Onghia; Igor Isajlović; María Teresa Spedicato; Gert Van Hoey; Anna Rindorf",
     "doi": "10.1093/icesjms/fsaf148",
     "evidence": [
@@ -491,27 +575,6 @@
     "status": "candidate",
     "title": "Fine-scale behaviour and population estimates of endangered sooty albatross suggest low exposure (while not excluding high sensitivity) to bycatch",
     "url": "https://doi.org/10.3354/meps14719",
-    "year": 2024
-  },
-  {
-    "authors": "Aymeric Fromant; Julien Collet; Cécile Vansteenberghe; Raphaël Musseau; Dominique P. Filippi; Karine Delord; Christophe Barbraud",
-    "doi": "10.1101/2024.04.14.589402",
-    "evidence": [
-      {
-        "method": "api",
-        "note": "Registro bibliográfico obtenido de OpenAlex.",
-        "source": "OpenAlex",
-        "type": "discovery",
-        "url": "https://openalex.org/W4394930372"
-      }
-    ],
-    "id": "W4394930372",
-    "sources": [
-      "OpenAlex"
-    ],
-    "status": "candidate",
-    "title": "Fine-scale behaviour and population estimates suggest low exposure but do not exclude high sensitivity to bycatch for Endangered sooty albatrosses",
-    "url": "https://doi.org/10.1101/2024.04.14.589402",
     "year": 2024
   },
   {
